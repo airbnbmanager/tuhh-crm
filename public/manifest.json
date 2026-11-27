@@ -1,0 +1,104 @@
+{
+  "name": "The Unique Haven Homes CRM",
+  "short_name": "TUHH CRM",
+  "description": "Luxury Homestays & Villas Operations, Booking Calendar, Payroll & WhatsApp CRM",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#BE123C",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": [
+    "business",
+    "travel",
+    "productivity",
+    "utilities"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "The Unique Haven Homes CRM Operations & Multi-Property Timeline"
+    },
+    {
+      "src": "assets/screenshot-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "The Unique Haven Homes Mobile Operations & Booking Calendar"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Room Calendar",
+      "short_name": "Calendar",
+      "description": "Multi-property occupancy calendar and stay timeline",
+      "url": "./?tab=calendar",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "All Bookings",
+      "short_name": "Bookings",
+      "description": "Manage reservations, check-ins, and guest payments",
+      "url": "./?tab=bookings",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Staff HRMS & Tasks",
+      "short_name": "Tasks",
+      "description": "Manage caretakers, cleaners, and salary settlements",
+      "url": "./?tab=hrms",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Property Expenses",
+      "short_name": "Expenses",
+      "description": "Track maintenance, utilities, and daily payouts",
+      "url": "./?tab=expenses",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
